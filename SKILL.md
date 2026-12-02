@@ -41,11 +41,11 @@ Read [references/scientific-content-contract.md](references/scientific-content-c
 - Match every conclusion to the displayed evidence. Correlation is not causality; gene-level change is not pathway proof; an uncorrected trend is not a validated result.
 - Do not force weakly annotated measurements into a biological identity to make a cleaner story. If a result is not integrated into the current workflow, show it as a standalone result and break the pipeline connection visually.
 - Define unfamiliar abbreviations at first relevant use. Put the expansion on the slide when it is needed to read the evidence; place supporting definitions in notes. Follow the requested slide and note languages. Use Arabic numerals for quantities in slides and notes.
-- For Chinese content, use ordinary Chinese for the object, operation, and decision; retain necessary software names, standard abbreviations, and clearer technical terms after definition. Separate prose with punctuation, line breaks, arrows, or aligned columns according to meaning; avoid centered dots as prose separators.
+- For Chinese content, use ordinary Chinese for the object, operation, and decision; retain necessary software names, standard abbreviations, and clearer technical terms after definition. Use standard academic phrasing rather than compressed slang, gamified/trading metaphors, or unexplained shorthand. Separate prose with punctuation, line breaks, arrows, or aligned columns according to meaning; avoid centered dots as prose separators.
 - Verify consequential literature and method claims against primary sources within the requested research scope. Use external context when it serves the question; distinguish it from the user's own results.
 - Write the content directly: question, evidence, interpretation, operation, and decision. Keep qualifications that affect these; remove repeated disclaimers, debate history, and ritual statements of what each slide does not claim. Follow `anti-defensive-writing` when available; the notes protocol contains the core rule.
 - Never use AI-generated images as experimental evidence. Use them only for clearly explanatory schematics, workflows, conceptual mechanisms, or non-data illustrations.
-- If a formula belongs in the main deck, pair it with one plain-language sentence stating its scientific role. Define every displayed symbol before or beside the formula. Render it as mathematics; never simulate subscripts or superscripts with ordinary body text. Use notes for intermediate reasoning that would crowd the slide, and backup slides for extended derivations requiring visual inspection.
+- If a formula belongs in the main deck, pair it with one plain-language sentence stating its scientific role. Define every displayed symbol before or beside the formula. Render displayed formulas, chemical formulas, charges, and subscripted symbols as real mathematics or native sub/superscripts on both slides and embedded figures; never simulate them with raw underscores or ordinary body text. Use notes for intermediate reasoning that would crowd the slide, and backup slides for extended derivations requiring visual inspection.
 
 ## Software Storytelling
 
@@ -104,7 +104,7 @@ After generation, inspect the source render, then re-inspect every page rendered
 - the shown panel or screenshot directly supports the stated claim;
 - figure identity, sample counts, analysis units, abbreviations, and evidence status are correct;
 - scientific figures are legible, schematics cannot be mistaken for data, formula meaning is explicit, and equation fonts, symbols, subscripts, superscripts, minus signs, and relation signs survive export without empty glyphs;
-- no text, caption, or label overlaps or crosses its container;
+- no text, caption, or label overlaps or crosses its container; parallel cards share balanced vertical spacing and aligned headings, and CJK/Latin line breaks leave no orphan punctuation or mid-word splits;
 - notes explain the page's question, method or evidence, and supported takeaway; transitions or decisions appear where useful, with material qualifications at the relevant point;
 - slides, notes, screenshots, and source manifests agree on numbers, analysis units, terminology, evidence identity, and software version; removed or replaced claims, visuals, terms, and versions do not survive in any of them;
 - parameter wording agrees with its recorded provenance and comparison scope; a current numerical example is not presented as a transferable constant;
