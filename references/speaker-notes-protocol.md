@@ -15,7 +15,9 @@ Explain, when relevant:
 
 Use spatial cues to locate the relevant comparison, then explain what to notice and why it matters. Use Arabic numerals for quantities. At first relevant use, explain unfamiliar abbreviations, material or cell identities, treatments, intervention targets, and comparison groups before interpreting their results. Explain their role in the study, not just the expanded name. If a visual is conceptual or demo data, identify that role clearly.
 
-Keep the visible slide focused on its question, operation, or result. Use notes to teach the experiment, figure, or calculation. When a slide requires both concise oral delivery and deep Q&A backing, split notes cleanly into a short spoken script (e.g., `【讲稿】`, ready to read aloud) and a detailed reference section (e.g., `【详细补充】`, mechanisms, derivations, operational bounds, and sources). Keep citations, exact panel locators, source paths, and asset provenance in a compact source block or manifest, separate from the spoken explanation. Add supporting context only when it helps explain the current page, and identify it as context rather than a displayed panel.
+Keep the visible slide focused on its question, operation, or result. Use notes to teach the experiment, figure, or calculation. When a slide requires both concise oral delivery and deep Q&A backing, split notes cleanly into a short spoken script (e.g., `【讲稿】`, ready to read aloud) and a detailed reference section (e.g., `【详细补充】`, mechanisms, derivations, operational bounds, and sources). Add supporting context only when it helps explain the current page, and identify it as off-slide context.
+
+Put bibliographic citations and exact panel locators in a compact source block separate from the spoken explanation. Keep local file paths, crop coordinates, and production provenance for assets and tools only in the planning or build manifest. Clear notes in the submission copy and retain only clean academic content in rehearsal or presentation notes. Follow the [delivery privacy checks](../SKILL.md#handoff-and-final-review).
 
 Write affirmative explanations of what is studied, measured, inferred, or proposed. Retain uncertainty at the point where it affects a claim or decision; remove repeated caveats, defensive comparisons, obsolete debate history, and statements about unrelated capabilities. There is no mandatory limitation paragraph. If a sentence only explains what the page is not doing, replace it with the actual operation or delete it unless the distinction is essential.
 
@@ -58,8 +60,8 @@ Explain only the design facts needed to interpret the evidence. For a hybrid wor
 
 For substantive pages, default to two sections in the requested note language:
 
-- **Spoken script (讲稿)**: natural oral prose following `question → experiment → comparison to look at → visible result → supported conclusion → next question`. Name the groups and the feature that supports the inference. Keep qualifications needed to understand that conclusion in the script.
-- **Deeper interpretation (深入解读)**: source-verified principles, control roles, experimental conditions, replication and statistics, calculations, and interpretation limits useful for questions. Explain the details that answer a concrete scientific question.
+- **Spoken script (讲稿)** follows `question → experiment → comparison to look at → visible result → supported conclusion → next question` in natural oral prose. Name the groups and the feature that supports the inference. Keep qualifications needed to understand that conclusion in the script.
+- **Deeper interpretation (深入解读)** leads with the source-verified biological or domain rationale for the design. Connect the underlying mechanism to the choice of model, controls, or readout and explain the trade-offs that shape the inference. Keep a short list of key `n` values and analysis units, means, and interpretive limits for questions. Use separate mechanism and key data subsections when useful. Omit rote recitations of figure legends, axis ranges, and layout details.
 
 Adapt this structure to an accepted reference deck; short transitions need only a script. Read the scripts consecutively to check the section handoff, terminology, oral rhythm, and why each next experiment follows. Audit the deeper interpretation separately so preparation detail stays out of the spoken narrative.
 

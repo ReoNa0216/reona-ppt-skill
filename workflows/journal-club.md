@@ -77,7 +77,7 @@ Classify reading questions by their role: a prerequisite for understanding, a co
 Default structure:
 
 1. **Question / concept onboarding** — introduce the problem and prerequisites needed for the evidence that follows.
-2. **Paper / team context** — briefly introduce the paper and key teams' relevant expertise near the opening; use a dedicated page only when the content warrants it.
+2. **Paper / team context** — introduce the paper and relevant teams near the opening. Keep team profiles factual and limited to verified formal names, degrees, official institutional roles, and core research areas. Use a dedicated page only when the content warrants it.
 3. **Experimental design** — show the paper's overall workflow before dense figures when needed.
 4. **Evidence chain** — organize main figures, supplementary evidence, and Methods by scientific question, splitting or combining panels according to their inferential role and readability.
 5. **Synthesis** — the contribution supported by the presented evidence, useful lessons, and consequential unresolved questions when present.
@@ -86,9 +86,13 @@ Use source panels for the key results and schematics to explain the design or me
 
 **Deep-read mode**: use the understanding map to choose explanations and emphasis within this evidence chain. A useful explanation can be retained after the original confusion has been resolved; the audience need not retrace the dialogue's chronology.
 
-Title figure slides by the scientific question or supported conclusion. Put each source panel locator once per slide, usually in the footer. Give literature cited in slides or notes a matching bibliographic entry with a DOI or source link.
+Keep formulaic colon prefixes such as `Step 1:` and `Background and team:` out of scientific titles. Put the publication year and journal in the citation. Omit slide counts and announcements about deck structure from body text and takeaway bands.
+
+Put each source panel locator once per slide, usually in the footer. Give literature cited in slides or notes a matching bibliographic entry with a DOI or source link.
 
 If one source figure supports sequential claims at different evidence levels, split those claims across slides when needed. For example, establish readout reliability or breadth before using a separate panel to argue mechanistic proximity; do not compress both into one slide merely because they share a figure number.
+
+Distinguish measured expression in the target organ, off-target expression, and demonstrated activity as the assays warrant. Avoid vague labels such as `功能表达` for expression alone or `配体` for a specified targeting monoclonal antibody.
 
 Preserve the source's statistical notation and denominator for every quoted metric. Record the exact statistic name, subset, threshold, analysis unit, and source locator; do not silently rewrite `Spearman ρ` as `R²` or present a subset percentage as if it described the full cohort.
 
@@ -108,15 +112,19 @@ The slide and spoken explanation together answer:
 
 Use the slide itself for the question, large evidence panels or explanatory diagrams, and brief guides needed to read them. Keep a prerequisite on the main path when later evidence depends on it. Express the user's emphasis through teaching depth; keep production labels and presenter assignments in the planning record.
 
+Use notes for color scale ranges, within-gate denominators, and per-sample details unless the audience needs them on the slide to read the evidence correctly. Retain original panel annotations that change interpretation, including marked lower and upper limits of quantification (`LLOQ` and `ULOQ`).
+
+Give a pair of source panels the available width when they answer the question together. For a verified replot, carry over the main paper's conventions where applicable, such as a plain white background, minimal gridlines, black axes with outward ticks, light translucent bars with clear outlines, solid points, and a coordinated palette. Follow the [shared figure guardrails](../SKILL.md#figure-and-layout-guardrails).
+
 ## Notes and backup placement
 
 Use the defaults and adaptations in the [Journal Club speaker-notes protocol](../references/speaker-notes-protocol.md#journal-club).
 
 Place supporting detail according to how it will be used:
 
-- **Notes**: explanation or supporting detail that can be understood alongside the current visual.
-- **Backup**: a specific follow-up question that needs its own figure, table, comparison, or extended derivation to answer. Each backup page should have a clear question and a connection to the main deck.
-- **Omit**: detail that adds neither understanding of the evidence nor a useful answer to a relevant follow-up question.
+- **Notes** — explain why the current experiment was designed this way and keep key data at hand for questions.
+- **Backup** — reserve a page for a follow-up question that needs its own figure, table, comparison, or extended derivation. Give each backup page a clear question and a connection to the main deck.
+- **Omit** — leave out detail that neither helps explain the evidence nor answers a relevant follow-up question.
 
 Use effective explanations from the reader's notes without copying resolved debate or drafting instructions into the spoken script. Match depth to the audience's needs; a possible question alone does not justify another page. After removing or moving a page, repair adjacent transitions and page references as part of the shared consistency check.
 

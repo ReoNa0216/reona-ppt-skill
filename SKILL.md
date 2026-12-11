@@ -36,11 +36,13 @@ Read [references/scientific-content-contract.md](references/scientific-content-c
 
 ## Shared Scientific Rules
 
-- Give each slide one scientific job and a clear message: a question, an operation to understand, or a supported result. The title should communicate that job, not merely name a dataset, file, module, or figure number.
+- Give each slide one scientific job. State the question, operation, or supported conclusion directly in the title.
+- Introduce researchers and teams through verified credentials, official institutional roles, and core research areas.
 - Put the analysis or experimental unit on the slide when it affects interpretation. When observations are nested, state what `n` counts rather than using cells, fields, wells, or repeated measurements as implicit independent units.
 - Match every conclusion to the displayed evidence. Correlation is not causality; gene-level change is not pathway proof; an uncorrected trend is not a validated result.
 - Do not force weakly annotated measurements into a biological identity to make a cleaner story. If a result is not integrated into the current workflow, show it as a standalone result and break the pipeline connection visually.
 - Define unfamiliar abbreviations at first relevant use. Put the expansion on the slide when it is needed to read the evidence; place supporting definitions in notes. Follow the requested slide and note languages. Use Arabic numerals for quantities in slides and notes.
+- Use established domain terms that identify the actual entity, operation, or readout. Avoid literal translations, vague umbrella labels, and invented shorthand. Use the same terms in slides and notes.
 - For Chinese content, use ordinary Chinese for the object, operation, and decision; retain necessary software names, standard abbreviations, and clearer technical terms after definition. Use standard academic phrasing rather than compressed slang, gamified/trading metaphors, or unexplained shorthand. Separate prose with punctuation, line breaks, arrows, or aligned columns according to meaning; avoid centered dots as prose separators.
 - Verify consequential literature and method claims against primary sources within the requested research scope. Use external context when it serves the question; distinguish it from the user's own results.
 - Write the content directly: question, evidence, interpretation, operation, and decision. Keep qualifications that affect these; remove repeated disclaimers, debate history, and ritual statements of what each slide does not claim. Follow `anti-defensive-writing` when available; the notes protocol contains the core rule.
@@ -82,6 +84,8 @@ If using an author manuscript or supplement, identify that source accurately. Ne
 
 - Never place a badge, caption, or added label over a scientific figure or software screenshot. Put interpretation outside the image frame.
 - Crop a source figure only to isolate a claim-bearing panel. Start from the highest-resolution authoritative source and retain the axes, legends, group labels, and annotations needed to interpret that panel; exclude neighboring panels and slide chrome. Check the embedded crop's effective resolution at its final display size; recover a sharper source or split the panel when details are blurred.
+- When two high-resolution source panels answer the scientific question, show them side by side without decorative progress bars, redundant metric cards, or grids of cards with colored sidebars.
+- When a supplementary PDF provides only a low-resolution bitmap, a high-resolution replot may use the underlying published Source Data or Supplementary Data. Verify exact agreement with the source values and preserve the original statistical treatment and missingness. Label the replot in the footer with its data source and statistical basis. Match the style of the main paper's statistical plots.
 - Check every metric and annotation against its container. No text may cross a divider, card edge, figure frame, or page edge.
 - Give non-intuitive charts readable axis labels and enough room to explain the statistic. Give complex equations dedicated width or split the explanation; never solve overflow by shrinking symbols until they are unreadable.
 - Prefer fewer legible panels over a comprehensive but unreadable collage. Evidence must remain readable at presentation scale.
@@ -99,13 +103,19 @@ Record the production tool, authoritative editable source, and latest deliverabl
 
 Map accepted content and style decisions and existing user authorization to the production workflow's prerequisites; resume at the first unmet requirement.
 
+For every delivered PPTX, remove local file paths, private asset-library names, production graphics-tool names, script names, internal asset IDs, and draft provenance. Check slide content, notes, picture `name` and `descr` attributes, document properties (`docProps/core.xml` and `docProps/app.xml`), and embedded media metadata.
+
+For vector crops from publisher PDFs, strip all out-of-crop page content, including vector paths, and recoverable download marks such as institution names and download dates. Use a clean, high-resolution raster crop whenever complete removal is uncertain. Inspect every media part before packaging and verify the delivered PPTX package at sign-off.
+
+For external or course submission, clear speaker notes and privacy-sensitive document properties in the submission copy. Limit rehearsal or presentation notes to clean academic content. Supply both copies when needed.
+
 After generation, inspect the source render, then re-inspect every page rendered from the final PPTX or exported PDF at presentation scale. Sign off on the final exported artifact; a correct source render is not sufficient. Apply these ReoNa-specific checks:
 
 - the shown panel or screenshot directly supports the stated claim;
 - figure identity, sample counts, analysis units, abbreviations, and evidence status are correct;
 - scientific figures are legible, schematics cannot be mistaken for data, formula meaning is explicit, and equation fonts, symbols, subscripts, superscripts, minus signs, and relation signs survive export without empty glyphs;
 - no text, caption, or label overlaps or crosses its container; parallel cards share balanced vertical spacing and aligned headings, and CJK/Latin line breaks leave no orphan punctuation or mid-word splits;
-- notes explain the page's question, method or evidence, and supported takeaway; transitions or decisions appear where useful, with material qualifications at the relevant point;
+- retained notes explain the page's question, method or evidence, and supported takeaway; transitions or decisions appear where useful, with material qualifications at the relevant point;
 - slides, notes, screenshots, and source manifests agree on numbers, analysis units, terminology, evidence identity, and software version; removed or replaced claims, visuals, terms, and versions do not survive in any of them;
 - parameter wording agrees with its recorded provenance and comparison scope; a current numerical example is not presented as a transferable constant;
 - each Progress workstream has the correct evidence profile; hybrid claims preserve both stage-level chains, while experimental claims keep units and `n`, performed execution, run validity, and repetition/corroboration distinct;
