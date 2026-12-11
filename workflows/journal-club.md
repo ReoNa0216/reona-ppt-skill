@@ -92,7 +92,7 @@ Put each source panel locator once per slide, usually in the footer. Give litera
 
 If one source figure supports sequential claims at different evidence levels, split those claims across slides when needed. For example, establish readout reliability or breadth before using a separate panel to argue mechanistic proximity; do not compress both into one slide merely because they share a figure number.
 
-Distinguish measured expression in the target organ, off-target expression, and demonstrated activity as the assays warrant. Avoid vague labels such as `功能表达` for expression alone or `配体` for a specified targeting monoclonal antibody.
+Distinguish target expression, off-target signal, and demonstrated functional activity as the assays warrant; name the specific reagent or construct rather than substituting vague umbrella labels or literal translations.
 
 Preserve the source's statistical notation and denominator for every quoted metric. Record the exact statistic name, subset, threshold, analysis unit, and source locator; do not silently rewrite `Spearman ρ` as `R²` or present a subset percentage as if it described the full cohort.
 
@@ -112,9 +112,7 @@ The slide and spoken explanation together answer:
 
 Use the slide itself for the question, large evidence panels or explanatory diagrams, and brief guides needed to read them. Keep a prerequisite on the main path when later evidence depends on it. Express the user's emphasis through teaching depth; keep production labels and presenter assignments in the planning record.
 
-Use notes for color scale ranges, within-gate denominators, and per-sample details unless the audience needs them on the slide to read the evidence correctly. Retain original panel annotations that change interpretation, including marked lower and upper limits of quantification (`LLOQ` and `ULOQ`).
-
-Give a pair of source panels the available width when they answer the question together. For a verified replot, carry over the main paper's conventions where applicable, such as a plain white background, minimal gridlines, black axes with outward ticks, light translucent bars with clear outlines, solid points, and a coordinated palette. Follow the [shared figure guardrails](../SKILL.md#figure-and-layout-guardrails).
+Keep secondary assay details (such as scale bounds, subset denominators, or per-sample values) in notes unless needed on the slide to prevent misreading. Retain interpretation-critical original panel annotations such as assay quantification limits (`LLOQ` / `ULOQ`), and apply the [shared figure guardrails](../SKILL.md#figure-and-layout-guardrails) for side-by-side source panels and source-data replots.
 
 ## Notes and backup placement
 

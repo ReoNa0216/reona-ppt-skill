@@ -42,8 +42,8 @@ Read [references/scientific-content-contract.md](references/scientific-content-c
 - Match every conclusion to the displayed evidence. Correlation is not causality; gene-level change is not pathway proof; an uncorrected trend is not a validated result.
 - Do not force weakly annotated measurements into a biological identity to make a cleaner story. If a result is not integrated into the current workflow, show it as a standalone result and break the pipeline connection visually.
 - Define unfamiliar abbreviations at first relevant use. Put the expansion on the slide when it is needed to read the evidence; place supporting definitions in notes. Follow the requested slide and note languages. Use Arabic numerals for quantities in slides and notes.
-- Use established domain terms that identify the actual entity, operation, or readout. Avoid literal translations, vague umbrella labels, and invented shorthand. Use the same terms in slides and notes.
-- For Chinese content, use ordinary Chinese for the object, operation, and decision; retain necessary software names, standard abbreviations, and clearer technical terms after definition. Use standard academic phrasing rather than compressed slang, gamified/trading metaphors, or unexplained shorthand. Separate prose with punctuation, line breaks, arrows, or aligned columns according to meaning; avoid centered dots as prose separators.
+- Use established academic domain terms consistently across slides and notes, identifying the actual entity, operation, or readout rather than literal translations, vague umbrella labels, slang, metaphors, or invented shorthand.
+- For Chinese content, use clear ordinary Chinese for the object, operation, and decision while retaining necessary software names, standard abbreviations, and defined technical terms. Separate prose with punctuation, line breaks, arrows, or aligned columns according to meaning; avoid centered dots as prose separators.
 - Verify consequential literature and method claims against primary sources within the requested research scope. Use external context when it serves the question; distinguish it from the user's own results.
 - Write the content directly: question, evidence, interpretation, operation, and decision. Keep qualifications that affect these; remove repeated disclaimers, debate history, and ritual statements of what each slide does not claim. Follow `anti-defensive-writing` when available; the notes protocol contains the core rule.
 - Never use AI-generated images as experimental evidence. Use them only for clearly explanatory schematics, workflows, conceptual mechanisms, or non-data illustrations.
@@ -103,11 +103,9 @@ Record the production tool, authoritative editable source, and latest deliverabl
 
 Map accepted content and style decisions and existing user authorization to the production workflow's prerequisites; resume at the first unmet requirement.
 
-For every delivered PPTX, remove local file paths, private asset-library names, production graphics-tool names, script names, internal asset IDs, and draft provenance. Check slide content, notes, picture `name` and `descr` attributes, document properties (`docProps/core.xml` and `docProps/app.xml`), and embedded media metadata.
+Keep every delivered PPTX free of local file paths, private asset-library or graphics-tool names, script names, internal asset IDs, draft provenance, and privacy-sensitive document properties across slides, notes, picture `name`/`descr` attributes, `docProps/core.xml`/`app.xml`, and embedded media metadata. Keep speaker notes strictly academic; clear speaker notes only when the user explicitly requests a note-free submission copy.
 
-For vector crops from publisher PDFs, strip all out-of-crop page content, including vector paths, and recoverable download marks such as institution names and download dates. Use a clean, high-resolution raster crop whenever complete removal is uncertain. Inspect every media part before packaging and verify the delivered PPTX package at sign-off.
-
-For external or course submission, clear speaker notes and privacy-sensitive document properties in the submission copy. Limit rehearsal or presentation notes to clean academic content. Supply both copies when needed.
+For vector crops from publisher PDFs, strip all out-of-crop page content (including hidden vector paths and recoverable download marks such as institution names or dates), or use a clean high-resolution raster crop. Verify the delivered PPTX package at sign-off.
 
 After generation, inspect the source render, then re-inspect every page rendered from the final PPTX or exported PDF at presentation scale. Sign off on the final exported artifact; a correct source render is not sufficient. Apply these ReoNa-specific checks:
 
