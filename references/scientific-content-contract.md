@@ -42,25 +42,21 @@ Apply the [task's review agreement](../workflows/idea-discussion.md#task-and-rev
 ## Slide roster
 ### Slide N — Audience-readable title
 - Archetype:
-- Progress evidence profile / current stage profile, when relevant:
-- Audience priority / required takeaway, for Progress:
 - Slide job:
 - Core message or learning takeaway:
-- Starting premise and source priority, for Progress when needed:
 - Context required:
-- Representation/inference lock, for a new analysis: input object / coordinate semantics / transformation or output / allowed inference / forbidden inference:
-- Evidence reading contract, for claim-bearing panels: scientific question / exact panel role / visible cue / supported inference / forbidden inference:
 - Evidence / asset IDs:
-- Computational lock, when relevant — stage input/operation/output; implementation/execution/result; parameter scope; transferable rule/current instance:
-- Experimental lock, when relevant — contrast/controls; units and exact n; performed execution; measurement/QC; evidence maturity; choice provenance:
-- Reported software version/snapshot, if relevant:
-- Formula and scientific/biological role, if any:
-- Decision contract, for Idea slides when relevant: analysis unit / input boundary / target / strongest credible alternative / pass-fail comparison / generalization or transfer definition:
-- Independent cross-check, when the main readout is indirect or plausibly confounded:
 - Claim IDs:
-- Material qualification to show or note, if it changes interpretation:
+- Material qualification (when interpretation-changing):
 - Speaker-note job:
 - Transition to next slide:
+
+<!-- Optional slide extensions — include only when relevant -->
+- Evidence reading contract (claim-bearing panels): question / panel role / visible cue / supported vs forbidden inference
+- Representation/inference lock (new or ambiguous analysis): input object / coordinates / transformation / allowed vs forbidden inference
+- Formula and scientific role / Reported software version:
+- Progress extensions: evidence or stage profile; audience priority; starting premise & source priority; computational or experimental lock (per routed reference)
+- Idea extensions: decision contract (unit / input boundary / target / credible alternative / pass-fail / transfer); independent cross-check
 
 ## Asset plan
 | Asset ID | Type | Source/path | Page/panel or screen state | Direct/crop/redraw/imagegen | Claim supported | Notes |
@@ -78,13 +74,9 @@ Use the representation/inference lock whenever terms such as distribution, state
 
 For each evidence panel, record one panel role and the visible cue that supports the claim. Direction, causality, stage localization, or biological identity requires evidence produced for that purpose; a panel's position or visual arrangement does not supply it.
 
-For a Progress workstream, preserve its question and starting premise, authoritative sources, current supported progress, and displayed evidence through references to the workstream record. Record the analysis or measurement object separately from the independent-repeat level when the inference needs it. Keep any material interpretation boundary with the relevant claim. If source review changes these facts, update the affected claims and pages.
+For a Progress workstream, reference the workstream record for its starting premise, authoritative sources, current progress, analysis/repeat units, and automatically inferred evidence profile. For `hybrid` claims, retain the stage handoff between experimental acquisition and computational analysis so neither stage stands in for the other.
 
-Also preserve the automatically inferred evidence profile. A `hybrid` claim must retain the handoff between experimental generation/acquisition and computational processing/analysis; do not let one audited stage stand in for the other.
-
-For a computational Progress workstream, preserve implementation, recorded execution, observed result, and consequential parameter provenance and comparison scope from the computational reference. Production may shorten wording while keeping source-only rules, local checks, and end-to-end comparisons distinguishable.
-
-For an experimental Progress workstream, preserve the scientific contrast, controls, experimental versus nested observational units, exact `n`, actual execution, applicable validity/QC, exclusions or attrition, and evidence maturity. The visible slide may be concise, but it may not convert technical repeats into independent replication, a representative example into prevalence, or a QC-passed run into a confirmed biological result.
+Apply the routed computational or experimental evidence reference ([progress-computational-evidence.md](progress-computational-evidence.md) / [progress-wet-lab-evidence.md](progress-wet-lab-evidence.md)) without duplicating its full ledger in the handoff. Concise slides may shorten wording, but must never turn source-only code into a completed run, local checks into end-to-end comparisons, technical repeats into independent replication, representative examples into prevalence, or QC-passed runs into confirmed biological conclusions.
 
 When an old deck is supplied as a reference, record whether each reused element is a style/layout reference, an explanatory pattern, or current scientific evidence. Only the last role can support a claim, and only after current-source verification.
 

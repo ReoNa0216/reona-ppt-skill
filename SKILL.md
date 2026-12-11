@@ -24,9 +24,7 @@ Route mixed decks section by section. Cover, agenda, transition, and closing pag
 - For research results, read the authoritative manuscript/report, methods, legends, and available results before outlining. For Progress workstreams, establish the actual starting premise and source priority before selecting the most informative supported progress. For software, inspect source and records for the version being reported.
 - Record the planning information required by the routed workflow. Use its named worksheets for new projects, or equivalent sections in an existing authoritative content source; avoid duplicate records.
 - Freeze each consequential claim as `claim → source → displayed evidence → analysis unit → boundary → evidence status`.
-- For each Progress workstream, infer its evidence profile from what the claim depends on, not from topic keywords. Route a hybrid claim stage by stage; do not require the user to preselect dry-lab or wet-lab mode.
-- For computational Progress claims, distinguish `implemented in source → executed in the recorded work → supported by a result artifact`. A source-code path alone does not prove execution. Record consequential parameter provenance and actual comparison scope using the computational reference.
-- For experimental Progress claims, distinguish `planned protocol → performed procedure → QC-passed measurement → observed result → independent repetition or corroboration`. Do not infer controls, independence, execution, or validation from a plausible protocol or polished plot.
+- For Progress workstreams, infer each claim's evidence profile (`computational`, `experimental`, `hybrid`, or `general`) by dependency and apply its matching evidence lock in [workflows/progress-update.md](workflows/progress-update.md#workstream-evidence-profile-router).
 - Use audience-readable descriptions, never internal folder or module names. Introduce each dataset before its result: what was sampled, the comparison, and the readout. Explain a limitation when it changes interpretation or a decision.
 - Distinguish **established / source-supported / inference / proposal** in planning. Do not expose these audit labels on slides unless they help the audience.
 
@@ -115,8 +113,7 @@ After generation, inspect the source render, then re-inspect every page rendered
 - no text, caption, or label overlaps or crosses its container; parallel cards share balanced vertical spacing and aligned headings, and CJK/Latin line breaks leave no orphan punctuation or mid-word splits;
 - retained notes explain the page's question, method or evidence, and supported takeaway; transitions or decisions appear where useful, with material qualifications at the relevant point;
 - slides, notes, screenshots, and source manifests agree on numbers, analysis units, terminology, evidence identity, and software version; removed or replaced claims, visuals, terms, and versions do not survive in any of them;
-- parameter wording agrees with its recorded provenance and comparison scope; a current numerical example is not presented as a transferable constant;
-- each Progress workstream has the correct evidence profile; hybrid claims preserve both stage-level chains, while experimental claims keep units and `n`, performed execution, run validity, and repetition/corroboration distinct;
+- Progress claims preserve their routed evidence profile, parameter provenance and comparison scope, stage-level execution/result distinctions, and experimental unit/repeat boundaries;
 - changes to scope are reflected in the current design and all dependent pages;
 - no generic summary or next-step page appears only for symmetry. End with completed outputs, critical synthesis, or an evidence-gated decision appropriate to the routed workflow.
 
